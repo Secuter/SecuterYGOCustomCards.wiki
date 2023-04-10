@@ -39,7 +39,7 @@ They share the same Summoning Type as Armorizing, the only difference is that th
 ![12345317](https://raw.githubusercontent.com/Secuter/SecuterYGOCustomCards-pics/main/12345317.png?raw=true)
 <h3>Exchange</h3>
 Where: Main Deck Monsters<br>
-Summon Type: Exchange Summon (but they don't need to be first Exchange Summoned)
+Summon Type: Exchange Summon (but they don't need to be first Exchange Summoned)<br>
 They are effect monsters similar to Spirit, they return to the hand during the End Phase and the Exchange Summon and then you can Exchange Summon a monster from hand that meets certain conditions depending on the card, eg. it could be a WATER monster, a Level 4 or a specific archetype. (They don't return to the hand if Exchange Summoned this turn.) Most Echange Monsters have an effect when Exchange Summoned.
 ![12341503](https://raw.githubusercontent.com/Secuter/SecuterYGOCustomCards-pics/main/12341503.png?raw=true)
 <h3>Runic</h3>
