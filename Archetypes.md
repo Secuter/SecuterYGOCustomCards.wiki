@@ -15,7 +15,7 @@
 [Ancient Oracle](https://secuter.github.io/SecuterYGOCustomCards-search/?setId=Ancient%20Oracle)<br>
 [Superancient Deepsea](https://secuter.github.io/SecuterYGOCustomCards-search/?setId=Superancient%20Deepsea)<br>
 [Normal Dragons](https://secuter.github.io/SecuterYGOCustomCards-search/?setId=Normal%20Dragons)<br>
-[Extra Pack Era 1](https://secuter.github.io/SecuterYGOCustomCards-search/?setId=Extra%20Pack%20Era%201)<hr>
+[Extra Pack Era 1](https://secuter.github.io/SecuterYGOCustomCards-search/?setId=Extra%20Pack%20Era%201)<hr><hr>
 <h3>Era 2</h3>
 
 [Geartron](https://secuter.github.io/SecuterYGOCustomCards-search/?setId=Geartron)<br>
@@ -56,16 +56,7 @@
 [Crearmor](https://secuter.github.io/SecuterYGOCustomCards-search/?setId=Crearmor)<br>
 [Fog Dragon](https://secuter.github.io/SecuterYGOCustomCards-search/?setId=Fog%20Dragon)<br>
 [Soulbound](https://secuter.github.io/SecuterYGOCustomCards-search/?setId=Soulbound)<br>
-[Irradiance](https://secuter.github.io/SecuterYGOCustomCards-search/?setId=Irradiance)<hr>
-<h3>Era 3 - The Six</h3>
-
-[Dark Sovereign](https://secuter.github.io/SecuterYGOCustomCards-search/?setId=Dark%20Sovereign)<br>
-[Freeflame](https://secuter.github.io/SecuterYGOCustomCards-search/?setId=Freeflame)<br>
-[Fluidsphere](https://secuter.github.io/SecuterYGOCustomCards-search/?setId=Fluidsphere)<br>
-[Ghoost](https://secuter.github.io/SecuterYGOCustomCards-search/?setId=Ghoost)<br>
-[Void Wanderer](https://secuter.github.io/SecuterYGOCustomCards-search/?setId=Void%20Wanderer)<br>
-[Amorphiend](https://secuter.github.io/SecuterYGOCustomCards-search/?setId=Amorphiend)<br>
-[Undead Eagle Overseer](https://secuter.github.io/SecuterYGOCustomCards-search/?setId=Undead%20Eagle%20Overseer)<hr>
+[Irradiance](https://secuter.github.io/SecuterYGOCustomCards-search/?setId=Irradiance)<hr><hr>
 <h3>Era 3 - Extra</h3>
 
 [Extra Pack Era 3](https://secuter.github.io/SecuterYGOCustomCards-search/?setId=Extra%20Pack%20Era%203)<br>
@@ -77,4 +68,22 @@
 [Zenit Dragon](https://secuter.github.io/SecuterYGOCustomCards-search/?setId=Zenit%20Dragon)<br>
 [Exoheart](https://secuter.github.io/SecuterYGOCustomCards-search/?setId=Exoheart)<br>
 [Armor Magician](https://secuter.github.io/SecuterYGOCustomCards-search/?setId=Armor%20Magician)<br>
-[Worldless](https://secuter.github.io/SecuterYGOCustomCards-search/?setId=Worldless)<hr>
+[Worldless](https://secuter.github.io/SecuterYGOCustomCards-search/?setId=Worldless)<br>
+[Arcaeonix](https://secuter.github.io/SecuterYGOCustomCards-search/?setId=Arcaeonix)<br>
+[Generaider](https://secuter.github.io/SecuterYGOCustomCards-search/?setId=Generaider)<br>
+[Plunder Patroll](https://secuter.github.io/SecuterYGOCustomCards-search/?setId=Plunder%20Patroll)<br>
+[Phantasm Spiral](https://secuter.github.io/SecuterYGOCustomCards-search/?setId=Phantasm%20Spiral)<br>
+[Wandering Summon](https://secuter.github.io/SecuterYGOCustomCards-search/?setId=Wandering%20Summon)<br>
+[Harpie](https://secuter.github.io/SecuterYGOCustomCards-search/?setId=Harpie)<hr>
+<h3>Era 3 - The Six</h3>
+
+[Dark Sovereign](https://secuter.github.io/SecuterYGOCustomCards-search/?setId=Dark%20Sovereign)<br>
+[Freeflame](https://secuter.github.io/SecuterYGOCustomCards-search/?setId=Freeflame)<br>
+[Fluidsphere](https://secuter.github.io/SecuterYGOCustomCards-search/?setId=Fluidsphere)<br>
+[Ghoost](https://secuter.github.io/SecuterYGOCustomCards-search/?setId=Ghoost)<br>
+[Void Wanderer](https://secuter.github.io/SecuterYGOCustomCards-search/?setId=Void%20Wanderer)<br>
+[Amorphiend](https://secuter.github.io/SecuterYGOCustomCards-search/?setId=Amorphiend)<br>
+[Undead Eagle Overseer](https://secuter.github.io/SecuterYGOCustomCards-search/?setId=Undead%20Eagle%20Overseer)<hr>
+<h3>Era 3 - Expansion</h3>
+
+[Archetype Expansion Pack](https://secuter.github.io/SecuterYGOCustomCards-search/?setId=Archetype%20Expansion%20Pack)<hr><hr>
