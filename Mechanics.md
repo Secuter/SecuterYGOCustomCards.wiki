@@ -1,9 +1,10 @@
 ## Original summoning mechanics
-![customtypes](https://imgur.com/YBo3tZU.png)
+![customtypes](https://i.imgur.com/xd0QGqu.png)
 <h3>Reverse-Xyz</h3>
 Where: Extra Deck Monsters<br>
 Summon Type: Xyz Summon<br>
 They are similar to Xyz Monster but uses subtraction between the monster levels. Eg. 1 Level 4 monster - 1 Level 8 monster. Also they are considered as both Xyz and Reverse-Xyz Monsters.
+
 ![12344512](https://raw.githubusercontent.com/Secuter/SecuterYGOCustomCards-pics/main/12344512.png?raw=true)
 <h3>Reunion</h3>
 Where: Extra Deck Monsters<br>
@@ -37,6 +38,13 @@ Where: Extra Deck Monsters<br>
 Summon Type: Armorizing Summon<br>
 They share the same Summoning Type as Armorizing, the only difference is that they uses 2 or more monsters as material. They are considered both as Armorizing and Exarmorizing Monsters.
 ![12345317](https://raw.githubusercontent.com/Secuter/SecuterYGOCustomCards-pics/main/12345317.png?raw=true)
+<h3>Wandering</h3>
+Where: Extra Deck Monsters<br>
+Summon Type: Wandering Summon (but it's a Quick Effect not a Summon procedure)<br>
+They are Summoned when a specific condition is met, with the peculiarity of not requiring any monsters as material. The condition is usually when you or your opponent do a specific action a X number of times in a single turn. (Such as sending cards from the deck to the GY, destroying cards, a specific Summoning, etc.).
+    - Each player can only Wandering Summon once per turn. (There are effects that enable multiple Summons.)
+    - Their summon is a Trigger Effect, not a Summon Procedure, so it can be negated with cards that negate monster effects but not with cards that negate a Summon.
+    They also can only be Summoned in the exact moment when the condition is met. So, if you choose to not Summon it in that chain, you cannot Wandering Summon it for the rest of the turn, but you can Wandering Summon a different monster when the condition is met. (This is also because the condition says for example 'When you activate your 4th Spell this turn', that is not 4 or more Spells, so if you miss the chance the condition is not met again when you activate your 5th or 6th Spell.)
 <h3>Exchange</h3>
 Where: Main Deck Monsters<br>
 Summon Type: Exchange Summon (but they don't need to be first Exchange Summoned)<br>
