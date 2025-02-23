@@ -75,7 +75,9 @@
 [Phantasm Spiral](https://secuter.github.io/SecuterYGOCustomCards-search/?setId=Phantasm%20Spiral)<br>
 [Wandering Summon](https://secuter.github.io/SecuterYGOCustomCards-search/?setId=Wandering%20Summon)<br>
 [Harpie](https://secuter.github.io/SecuterYGOCustomCards-search/?setId=Harpie)<br>
-[Star Seraph](https://secuter.github.io/SecuterYGOCustomCards-search/?setId=Star%20Seraph)<hr>
+[Star Seraph](https://secuter.github.io/SecuterYGOCustomCards-search/?setId=Star%20Seraph)<br>
+[Phantom Riders](https://secuter.github.io/SecuterYGOCustomCards-search/?setId=Phantom%20Riders)<br>
+[Arcaneblade](https://secuter.github.io/SecuterYGOCustomCards-search/?setId=Arcaneblade)<hr>
 <h3>Era 3 - The Six</h3>
 
 [Dark Sovereign](https://secuter.github.io/SecuterYGOCustomCards-search/?setId=Dark%20Sovereign)<br>
