@@ -8,6 +8,7 @@ They are similar to Xyz Monster but uses subtraction between the monster levels.
   <img src="https://raw.githubusercontent.com/Secuter/SecuterYGOCustomCards-pics/main/12344512.png?raw=true" style="max-width: 100%;">
   <img src="https://raw.githubusercontent.com/Secuter/SecuterYGOCustomCards-pics/main/12341013.png?raw=true" style="max-width: 100%;">
 </p><hr>
+
 ### Reunion
 Where: Extra Deck Monsters<br>
 Summon Type: Reunion Summon<br>
@@ -16,6 +17,7 @@ They are Special Summoned using monsters with a total sum of Levels/Ranks/Link-R
   <img src="https://raw.githubusercontent.com/Secuter/SecuterYGOCustomCards-pics/main/12344608.png?raw=true" style="max-width: 100%;">
   <img src="https://raw.githubusercontent.com/Secuter/SecuterYGOCustomCards-pics/main/12345415.png?raw=true" style="max-width: 100%;">
 </p><hr>
+
 ### Ignition
 Where: Extra Deck Monsters<br>
 Summon Type: Ignition Summon<br>
@@ -24,6 +26,7 @@ They use as material 1 monster from the field and 1 or more cards from the hand.
   <img src="https://raw.githubusercontent.com/Secuter/SecuterYGOCustomCards-pics/main/12340717.png?raw=true" style="max-width: 100%;">
   <img src="https://raw.githubusercontent.com/Secuter/SecuterYGOCustomCards-pics/main/12342512.png?raw=true" style="max-width: 100%;">
 </p><hr>
+
 ### Echo
 Where: Main Deck Monsters<br>
 Summon Type: Echo Summon<br>
@@ -32,6 +35,7 @@ They use 1 Extra Deck Monster as material that becomes equipped to the Echo Mons
   <img src="https://raw.githubusercontent.com/Secuter/SecuterYGOCustomCards-pics/main/12340433.png?raw=true" style="max-width: 100%;">
   <img src="https://raw.githubusercontent.com/Secuter/SecuterYGOCustomCards-pics/main/12341017.png?raw=true" style="max-width: 100%;">
 </p><hr>
+
 ### Armor
 Where: Spells, Traps and Monsters<br>
 Summon Type: --- (they are a Card Type like Pendulums)<br>
@@ -41,6 +45,7 @@ Attaching an Armor Card to a monster starts a Chain and targets the monster, als
   <img src="https://raw.githubusercontent.com/Secuter/SecuterYGOCustomCards-pics/main/12341503.png?raw=true" style="max-width: 100%;">
   <img src="https://raw.githubusercontent.com/Secuter/SecuterYGOCustomCards-pics/main/12345301.png?raw=true" style="max-width: 100%;">
 </p><hr>
+
 ### Armorizing
 Where: Extra Deck Monsters<br>
 Summon Type: Armorizing Summon<br>
@@ -50,6 +55,7 @@ The minimum number of armors the material must have are also the number of 'Shie
   <img src="https://raw.githubusercontent.com/Secuter/SecuterYGOCustomCards-pics/main/12341513.png?raw=true" style="max-width: 100%;">
   <img src="https://raw.githubusercontent.com/Secuter/SecuterYGOCustomCards-pics/main/12341515.png?raw=true" style="max-width: 100%;">
 </p><hr>
+
 ### Exarmorizing
 Where: Extra Deck Monsters<br>
 Summon Type: Armorizing Summon<br>
@@ -58,7 +64,8 @@ They share the same Summoning Type as Armorizing, the only difference is that th
   <img src="https://raw.githubusercontent.com/Secuter/SecuterYGOCustomCards-pics/main/12345317.png?raw=true" style="max-width: 100%;">
   <img src="https://raw.githubusercontent.com/Secuter/SecuterYGOCustomCards-pics/main/12341027.png?raw=true" style="max-width: 100%;">
 </p><hr>
-<h2>Wandering</h2>
+
+### Wandering
 Where: Extra Deck Monsters<br>
 Summon Type: Wandering Summon (but it's a Quick Effect not a Summon procedure)<br>
 They are Summoned when a specific condition is met, with the peculiarity of not requiring any monsters as material. The condition is usually when you or your opponent do a specific action a X number of times in a single turn. (Such as sending cards from the deck to the GY, destroying cards, a specific Summoning, etc.).
@@ -69,14 +76,16 @@ They are Summoned when a specific condition is met, with the peculiarity of not 
   <img src="https://raw.githubusercontent.com/Secuter/SecuterYGOCustomCards-pics/main/12345707.png?raw=true" style="max-width: 100%;">
   <img src="https://raw.githubusercontent.com/Secuter/SecuterYGOCustomCards-pics/main/12345716.png?raw=true" style="max-width: 100%;">
 </p><hr>
+
 ### Exchange
 Where: Main Deck Monsters<br>
 Summon Type: Exchange Summon (but they don't need to be first Exchange Summoned)<br>
-They are effect monsters similar to Spirit, they return to the hand during the End Phase and the Exchange Summon and then you can Exchange Summon a monster from hand that meets certain conditions depending on the card, eg. it could be a WATER monster, a Level 4 or a specific archetype. (They don't return to the hand if Exchange Summoned this turn.) Most Echange Monsters have an effect when Exchange Summoned.
+They are effect monsters similar to Spirit monsters, they return to the hand during the End Phase and then you can Exchange Summon a monster from hand that meets certain conditions depending on the card, eg. it could be a WATER monster, a Level 4 or a specific archetype. (They don't return to the hand if Exchange Summoned this turn.) Most Echange Monsters have an effect when Exchange Summoned.
 <p align="center">
   <img src="https://raw.githubusercontent.com/Secuter/SecuterYGOCustomCards-pics/main/12343013.png?raw=true" style="max-width: 100%;">
   <img src="https://raw.githubusercontent.com/Secuter/SecuterYGOCustomCards-pics/main/12343011.png?raw=true" style="max-width: 100%;">
 </p><hr>
+
 ### Runic
 Where: Spells, Traps and Monsters<br>
 Summon Type: ---<br>
